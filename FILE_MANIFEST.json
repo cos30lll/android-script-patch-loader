@@ -1,0 +1,125 @@
+{
+  "schema": "patchMethodPublicFilesV1",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 57,
+      "sha256": "310e58427d08976b985773b833358c756bd94d609848cd09cd695fae948f0627"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 2584,
+      "sha256": "ba47a13de52b1c5f08a655e5c43dbdf6fd4e5499452bb96ea395aa6b33e45761"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 55,
+      "sha256": "a5239e0d2d403e4678eaf28010d833d0d35c4ce632141871ac35c1faf1086191"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 653,
+      "sha256": "664d6678bd79139436ec3d638a7d393d74823474bf030f6235d1eac4348a31c4"
+    },
+    {
+      "path": "artifacts/EndPoemNoRootPatchV5.zip",
+      "bytes": 2464671,
+      "sha256": "e57e80c2eac7727f7303ad2423edfae7876fcb6571211f967a7883b225a8c902"
+    },
+    {
+      "path": "artifacts/NOTICE.md",
+      "bytes": 815,
+      "sha256": "6d7f6d34e757bcc61f4a813004fddf15fd49e695c9c0df67e471f79e65e2bc13"
+    },
+    {
+      "path": "config/opcodeMap.json",
+      "bytes": 1570,
+      "sha256": "692c3b8ed9d1992b4287840db22aef229710200980dc11a58e1f6a03297ffd70"
+    },
+    {
+      "path": "config/publisherPublicKey.hex",
+      "bytes": 65,
+      "sha256": "11c6af8d0818caa0dd9bfe88e877a5a6aa111924841f3d82f621a6ef8b37a3b7"
+    },
+    {
+      "path": "config/target.json",
+      "bytes": 972,
+      "sha256": "6873643d9407de916b08728a284e799cfdc63f41a75ebfa7ed2dc888f762b371"
+    },
+    {
+      "path": "docs/fromZeroAndCodex.md",
+      "bytes": 19932,
+      "sha256": "ea53b20ccfb24944a637b99aa692c61b39837a8e181c82b10efc8b23828c5c71"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 2591,
+      "sha256": "17428ce535cbca02f1afd922916e881adfc0dea4ed02950b27386c6d0f02a075"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 18318,
+      "sha256": "7019eb23d4e6549ea9099ee5c24672ca2c3a086c9c885c38dc5a8d14d6eadf03"
+    },
+    {
+      "path": "LICENSES/xdis-COPYING.txt",
+      "bytes": 18046,
+      "sha256": "db296f2f7f35bca3a174efb0eb392b3b17bd94b341851429a3dff411b1c2fc73"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2682,
+      "sha256": "6fa9a4a9a8a02491b980469641533128213c14113f3630a76c74395865a3b02a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 33,
+      "sha256": "5c3cd5fad02bc76ee08e5274c513aec5e7079bc5b0c90e03eee5535ec87fb8be"
+    },
+    {
+      "path": "src/LICENSE",
+      "bytes": 1097,
+      "sha256": "8d135f0fb13a72d525968e2b82370ed9322678a75f1d19e3d6410dbdb6546a15"
+    },
+    {
+      "path": "src/runtimeBootstrap.py",
+      "bytes": 13231,
+      "sha256": "6f4df8d31a9d5073600bdbbb4d6fa90695be871664e9312c431ba9d4ef429cda"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "bytes": 1229,
+      "sha256": "529f4fd385732f1e3c0daf907d40ba507a085baf39f1f9f680ff684e84212964"
+    },
+    {
+      "path": "tools/buildPatch.py",
+      "bytes": 5127,
+      "sha256": "002781cc7631b5024f046d42e0a0768a991fa6272980f17f724cae9a269cce99"
+    },
+    {
+      "path": "tools/patchCodec.py",
+      "bytes": 11887,
+      "sha256": "1d189f061a8f6a3f9683279dae74fcabebb9b9a2aa49485ec6114e55e0bf8a90"
+    },
+    {
+      "path": "tools/releaseTools.py",
+      "bytes": 5486,
+      "sha256": "bb676038888c4921688afb7427cbb27d502a94c4dadd56465c178e61c3ed1b52"
+    },
+    {
+      "path": "validation/packagingValidation.json",
+      "bytes": 1172,
+      "sha256": "5e5af93520b4a3f69010100e65b9eca3b17876d7a9e8f71045258d804a3c0d43"
+    },
+    {
+      "path": "validation/runtimeSummary.json",
+      "bytes": 1885,
+      "sha256": "20b8b39f4496ca8e7d8c50aba7181aafec7eff021d08f5ce3baf572825f22dd1"
+    },
+    {
+      "path": "validation/windowsBuildResult.json",
+      "bytes": 759,
+      "sha256": "81efd2b8027926794a678620ef6c8a1db0f9e605cf9693053cdb8658a7c13570"
+    }
+  ]
+}

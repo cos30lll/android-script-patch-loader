@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-28",
+  "platform": "Windows x86_64",
+  "python": "3.12.10",
+  "dependencies": {
+    "xdis": "6.1.8",
+    "cryptography": "41.0.7"
+  },
+  "signatureVerified": true,
+  "result": {
+    "candidateId": "noRootPatchV5-1514be7193cf-dfb4f3499462f506",
+    "replacementBytes": 2437404,
+    "replacementSha256": "d4694b5582ccc63c1b553ac166fdf6e28c250977a47876f35a15c4fffe95637d",
+    "bootstrapSha256": "d82b3cdb842521ece72f413ba06f9eb785f3ea2ca651653fa925600dc22d380f",
+    "matchesPublishedV5Bytes": true,
+    "matchesPublishedV5Source": true,
+    "zlibVersion": "1.3.1",
+    "zlibRuntimeVersion": "1.3.1",
+    "executedTargetCode": false,
+    "deployedToGame": false,
+    "publisherSignatureCreated": false
+  },
+  "deviceTestPerformed": false
+}

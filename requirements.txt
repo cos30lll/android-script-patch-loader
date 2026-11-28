@@ -1,0 +1,2 @@
+xdis==6.1.8
+cryptography==41.0.7

@@ -1,0 +1,21 @@
+{
+  "candidateId": "noRootPatchV5-1514be7193cf-dfb4f3499462f506",
+  "sourceVersion": "202611271658",
+  "originalSha256": "1514be7193cf5cbda3b6ba146c3afa0b9a55d163636959f63cc3f4d256176358",
+  "replacementSha256": "d4694b5582ccc63c1b553ac166fdf6e28c250977a47876f35a15c4fffe95637d",
+  "replacementBytes": 2437404,
+  "librarySha256": "c96d309cbb536def9d7bc72662655f78d5fd2c7b65b922513c73d0e0928fdafb",
+  "libraryBytes": 5225096,
+  "bootstrapSha256": "d82b3cdb842521ece72f413ba06f9eb785f3ea2ca651653fa925600dc22d380f",
+  "bootstrapSourceBytes": 13299,
+  "bootstrapSourceChars": 10927,
+  "packageName": "com.netease.cfxf",
+  "versionName": "5.5",
+  "versionCode": 103,
+  "abi": "arm64-v8a",
+  "originalBytes": 19085,
+  "resource": "0a/0acd3ce7da64a9d78fbe9ab330c576f2",
+  "moduleFilename": "gclient/init_client.py",
+  "runtimeRoot": "/data/user/0/com.netease.cfxf/files/EndPoem/run",
+  "originalV5ZipSha256": "e57e80c2eac7727f7303ad2423edfae7876fcb6571211f967a7883b225a8c902"
+}

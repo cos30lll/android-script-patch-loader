@@ -1,0 +1,63 @@
+name: Validate source and rebuild V5
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Check file manifest and Python syntax
+        shell: python
+        run: |
+          import ast
+          import hashlib
+          import json
+          from pathlib import Path
+          manifest = json.loads(Path('FILE_MANIFEST.json').read_text(encoding='utf-8'))
+          for row in manifest['files']:
+              body = Path(row['path']).read_bytes()
+              assert len(body) == row['bytes'], row['path']
+              assert hashlib.sha256(body).hexdigest() == row['sha256'], row['path']
+          for folder in ('src', 'tools'):
+              for path in Path(folder).glob('*.py'):
+                  ast.parse(path.read_text(encoding='utf-8'), filename=str(path))
+          print('File manifest and Python syntax verified')
+      - name: Verify signed V5 archive
+        run: python -B tools/releaseTools.py verify
+      - name: Extract verified build inputs
+        run: python -B tools/releaseTools.py extract --output work/inputs
+      - name: Rebuild fixed V5 resource
+        run: python -B tools/buildPatch.py --original work/inputs/original.bin --library work/inputs/libEndPoem.so --output work/rebuilt
+      - name: Compare rebuilt resource with the signed original
+        shell: python
+        run: |
+          import json
+          import sys
+          from pathlib import Path
+          sys.path.insert(0, 'tools')
+          from patchCodec import unpackResource
+          from releaseTools import readVerifiedRelease, ResourceName
+          result = json.loads(Path('work/rebuilt/buildResult.json').read_text(encoding='utf-8'))
+          original = readVerifiedRelease(Path('artifacts/EndPoemNoRootPatchV5.zip'))
+          rebuilt = (Path('work/rebuilt/replacement') / ResourceName).read_bytes()
+          assert result['matchesPublishedV5Source'], 'Bootstrap source differs'
+          assert unpackResource(rebuilt) == unpackResource(original['replacement/' + ResourceName]), 'Decoded resource differs'
+          print('Decoded resource matches; compressed bytes match:', result['matchesPublishedV5Bytes'])
