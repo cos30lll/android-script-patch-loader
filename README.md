@@ -1,4 +1,4 @@
-# Android Script Patch Loader
+# Android Script Patch Loader [ECAPI 中转站](https://ecmod.zhake.win)的许愿编程生成
 
 通过脚本补丁在《超凡先锋》Android 版中加载 EndPoem 的工具，提供补丁构建、验签和运行时引导源码。EndPoem 本体仅提供编译产物。
 
