@@ -18,8 +18,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 653,
-      "sha256": "664d6678bd79139436ec3d638a7d393d74823474bf030f6235d1eac4348a31c4"
+      "bytes": 587,
+      "sha256": "7072eca99df7e33fe16ed19c4289dfba87d04a94b60fe222b47c5fce8c7284d8"
     },
     {
       "path": "artifacts/EndPoemNoRootPatchV5.zip",
@@ -28,8 +28,8 @@
     },
     {
       "path": "artifacts/NOTICE.md",
-      "bytes": 815,
-      "sha256": "6d7f6d34e757bcc61f4a813004fddf15fd49e695c9c0df67e471f79e65e2bc13"
+      "bytes": 749,
+      "sha256": "baf7b4f8edc941d5d4fd665973f7c7141d550b125df59569eeba15eb20b0d162"
     },
     {
       "path": "config/opcodeMap.json",
@@ -47,14 +47,19 @@
       "sha256": "6873643d9407de916b08728a284e799cfdc63f41a75ebfa7ed2dc888f762b371"
     },
     {
-      "path": "docs/fromZeroAndCodex.md",
-      "bytes": 19932,
-      "sha256": "ea53b20ccfb24944a637b99aa692c61b39837a8e181c82b10efc8b23828c5c71"
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 4688,
+      "sha256": "0009948ac7e50d0867020a00e526007341adf3b39fd15877f885b056e6d0343d"
+    },
+    {
+      "path": "docs/BUILD.md",
+      "bytes": 3734,
+      "sha256": "52bc4f650fad3961008c65714ec2bef07b25a04036f3f265df685c03a7311fa5"
     },
     {
       "path": "docs/VALIDATION.md",
-      "bytes": 2591,
-      "sha256": "17428ce535cbca02f1afd922916e881adfc0dea4ed02950b27386c6d0f02a075"
+      "bytes": 1754,
+      "sha256": "6bfbccb99773fbdd218b41826d2498809612f3a50f635846b7e50b151955fc8d"
     },
     {
       "path": "LICENSE",
@@ -68,8 +73,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2682,
-      "sha256": "6fa9a4a9a8a02491b980469641533128213c14113f3630a76c74395865a3b02a"
+      "bytes": 1402,
+      "sha256": "dad8f5c479542577fb19ee78d14a2ced97f62d604f891b1e26215e9f316b0866"
     },
     {
       "path": "requirements.txt",
@@ -88,8 +93,8 @@
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 1229,
-      "sha256": "529f4fd385732f1e3c0daf907d40ba507a085baf39f1f9f680ff684e84212964"
+      "bytes": 1163,
+      "sha256": "b876a3ce4ab58acd21200065c2b2e6db47b11e804130dec12487c5d090fd55bc"
     },
     {
       "path": "tools/buildPatch.py",
